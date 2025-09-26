@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Sederhana</title>
+  <script>
+    function hitung() {
+      let angka1 = parseFloat(document.getElementById("angka1").value);
+      let angka2 = parseFloat(document.getElementById("angka2").value);
+      let hasil = angka1 + angka2;
+      document.getElementById("hasil").innerText = "Hasil: " + hasil;
+    }
+  </script>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+  <h2>Kalkulator Penjumlahan</h2>
+  <input type="number" id="angka1" placeholder="Masukkan angka pertama"> +
+  <input type="number" id="angka2" placeholder="Masukkan angka kedua">
+  <br><br>
+  <button onclick="hitung()">Hitung</button>
+  <p id="hasil"></p>
+</body>
+</html>
